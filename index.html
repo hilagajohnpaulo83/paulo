@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of John Paulo Hilaga — Information Technology Student and Aspiring Software Developer." />
+  <title>John Paulo Hilaga | Portfolio</title>
+
+  <!-- Favicon matching the dark navy & violet identity -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171722' stroke='%237541D8' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='%23FFFFFF'%3EJP%3C/text%3E%3C/svg%3E" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb--top"></div>
+    <div class="bg-orb bg-orb--mid"></div>
+    <div class="bg-orb bg-orb--bottom"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- ==================================================
+       NAVIGATION BAR
+       ================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="John Paulo Hilaga Home">
+        <span class="brand__mark" aria-hidden="true">JP</span>
+        <span class="brand__text">JOHN PAULO HILAGA</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--primary btn--sm nav-cta">Let's Connect</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobileMenu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-menu__list">
+          <li><a href="#home" class="mobile-menu__link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="mobile-menu__link" data-section="about">About</a></li>
+          <li><a href="#skills" class="mobile-menu__link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="mobile-menu__link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="mobile-menu__link" data-section="education">Education</a></li>
+          <li><a href="#contact" class="mobile-menu__link" data-section="contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary mobile-menu__cta">Let's Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================================================
+         HERO SECTION
+         ================================================== -->
+    <section class="section hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Information Technology Portfolio</span>
+          </div>
+
+          <h1 class="hero__title">Hi, I'm John Paulo</h1>
+
+          <p class="hero__subtitle">
+            Information Technology Student &amp; Aspiring Software Developer
+          </p>
+
+          <p class="hero__description">
+            I'm passionate about technology, programming, database management, and creating
+            digital experiences that combine functionality with thoughtful design.
+          </p>
+
+          <blockquote class="hero__quote">
+            <p>"Every line of code is an opportunity to create something meaningful."</p>
+            <footer>— John Paulo Hilaga</footer>
+          </blockquote>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore My Projects</span>
+              <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#about" class="btn btn--secondary">More About Me</a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay">
+          <div class="portrait-card">
+            <div class="portrait-card__glow" aria-hidden="true"></div>
+            <div class="portrait-card__frame" id="profileFrame">
+              <img src="assets/profile.jpg" alt="John Paulo Hilaga — Information Technology Student" class="portrait-card__img"
+                id="profileImage" />
+              <!-- Fallback placeholder shown only if assets/profile.jpg cannot be loaded -->
+              <div class="portrait-card__placeholder" id="profilePlaceholder" hidden>
+                <div class="placeholder-monogram" aria-hidden="true">JP</div>
+                <p class="placeholder-label">Profile Photo Placeholder</p>
+                <span class="placeholder-path">Place photo at assets/profile.jpg</span>
+              </div>
+            </div>
+            <div class="portrait-card__badge">
+              <span class="badge-indicator" aria-hidden="true"></span>
+              <div class="badge-copy">
+                <span class="badge-name">John Paulo Hilaga</span>
+                <span class="badge-role">IT Student &bull; Developer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         ABOUT ME SECTION
+         ================================================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-editorial">
+          <!-- Left Column: Editorial Label, Serif Heading & Personal Quote -->
+          <div class="about-editorial__left reveal">
+            <span class="about-editorial__label">02 / ABOUT ME</span>
+            <h2 class="about-editorial__heading">More Than Just Code</h2>
+            <div class="about-editorial__divider" aria-hidden="true"></div>
+            <blockquote class="about-editorial__quote">
+              <p>
+                "Technology gives me the tools to create, curiosity gives me the reason to
+                explore, and every project helps me grow."
+              </p>
+              <footer>— John Paulo Hilaga</footer>
+            </blockquote>
+          </div>
+
+          <!-- Right Column: Narrative Paragraphs & Three Information Columns -->
+          <div class="about-editorial__right reveal reveal--delay">
+            <div class="about-editorial__prose">
+              <p>
+                I am John Paulo Hilaga, an Information Technology student passionate about software
+                development, database management, and creating meaningful digital experiences.
+                I enjoy learning how technology works and discovering ways to transform ideas
+                into practical and useful solutions.
+              </p>
+              <p>
+                My learning journey continues through exploring HTML, CSS, Java, MySQL, and
+                UI/UX design. Each technology allows me to develop different skills, from building
+                structured websites and programming applications to organizing data and designing
+                user-friendly interfaces. I believe that becoming a better developer takes
+                curiosity, patience, creativity, and continuous learning.
+              </p>
+            </div>
+
+            <div class="about-editorial__meta" aria-label="Approach, mindset, and core interest">
+              <div class="about-meta-item">
+                <span class="about-meta-item__label">01 — APPROACH</span>
+                <p class="about-meta-item__value">Creative Problem Solving</p>
+              </div>
+              <div class="about-meta-item">
+                <span class="about-meta-item__label">02 — MINDSET</span>
+                <p class="about-meta-item__value">Always Learning</p>
+              </div>
+              <div class="about-meta-item">
+                <span class="about-meta-item__label">03 — INTEREST</span>
+                <p class="about-meta-item__value">Development &amp; Design</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         TECHNICAL SKILLS SECTION
+         ================================================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="skills-editorial">
+          <!-- Left Column (~40%): Section Label, Serif Heading & Overview -->
+          <div class="skills-editorial__left reveal">
+            <span class="skills-editorial__label">03 / TECHNICAL SKILLS</span>
+            <h2 class="skills-editorial__heading">My Skills &amp; Expertise</h2>
+            <div class="skills-editorial__divider" aria-hidden="true"></div>
+            <p class="skills-editorial__desc">
+              Technologies and creative skills I continue to explore through learning, practice,
+              and hands-on development. Each skill represents an important part of my journey as
+              an aspiring developer.
+            </p>
+          </div>
+
+          <!-- Right Column (~60%): Four Horizontal Skill Category Rows -->
+          <div class="skills-editorial__right reveal reveal--delay">
+            <article class="skill-row">
+              <div class="skill-row__header">
+                <span class="skill-row__number">01</span>
+                <h3 class="skill-row__category">WEB DEVELOPMENT</h3>
+              </div>
+              <div class="skill-row__content">
+                <p class="skill-row__meta">
+                  <span class="skill-row__meta-label">Technologies:</span>
+                  <span class="skill-row__techs">HTML, CSS</span>
+                </p>
+                <p class="skill-row__desc">
+                  Creating structured web pages, responsive layouts, and visually appealing
+                  website interfaces.
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-row">
+              <div class="skill-row__header">
+                <span class="skill-row__number">02</span>
+                <h3 class="skill-row__category">PROGRAMMING</h3>
+              </div>
+              <div class="skill-row__content">
+                <p class="skill-row__meta">
+                  <span class="skill-row__meta-label">Technology:</span>
+                  <span class="skill-row__techs">Java</span>
+                </p>
+                <p class="skill-row__desc">
+                  Developing programming logic, understanding object-oriented concepts, and
+                  building application functionality.
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-row">
+              <div class="skill-row__header">
+                <span class="skill-row__number">03</span>
+                <h3 class="skill-row__category">DATABASE MANAGEMENT</h3>
+              </div>
+              <div class="skill-row__content">
+                <p class="skill-row__meta">
+                  <span class="skill-row__meta-label">Technology:</span>
+                  <span class="skill-row__techs">MySQL</span>
+                </p>
+                <p class="skill-row__desc">
+                  Organizing information, managing relational databases, and understanding SQL
+                  operations.
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-row">
+              <div class="skill-row__header">
+                <span class="skill-row__number">04</span>
+                <h3 class="skill-row__category">UI/UX DESIGN</h3>
+              </div>
+              <div class="skill-row__content">
+                <p class="skill-row__meta">
+                  <span class="skill-row__meta-label">Specialization:</span>
+                  <span class="skill-row__techs">
+                    User Interface Design, User Experience, Wireframing, and Visual Design.
+                  </span>
+                </p>
+                <p class="skill-row__desc">
+                  Exploring user-centered design principles and creating intuitive, accessible,
+                  and visually consistent interfaces.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         PROJECTS SECTION
+         ================================================== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio Gallery</span>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">
+            Some of the projects and systems I have worked on.
+          </p>
+        </div>
+
+        <!-- Rendered dynamically from PROJECTS_DATA in js/main.js for easy updates -->
+        <div class="projects__grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         EDUCATION SECTION
+         ================================================== -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="edu-header reveal">
+          <span class="edu-header__label">05 / EDUCATION &amp; ACADEMIC BACKGROUND</span>
+          <h2 class="edu-header__heading">My Educational Journey</h2>
+          <div class="edu-header__divider" aria-hidden="true"></div>
+          <p class="edu-header__intro">
+            Every chapter of my education has helped shape my knowledge, strengthen my curiosity,
+            and build the foundation for my journey in technology.
+          </p>
+        </div>
+
+        <div class="edu-timeline">
+          <!-- 1. Current College Education -->
+          <article class="edu-item reveal">
+            <div class="edu-item__marker edu-item__marker--active" aria-hidden="true">
+              <span class="edu-item__dot"></span>
+            </div>
+
+            <div class="edu-card card-glass">
+              <div class="edu-card__logo-wrap">
+                <img
+                  src="assets/images/dssc-logo.png"
+                  alt="Davao del Sur State College official school logo"
+                  class="edu-card__logo"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="edu-card__body">
+                <div class="edu-card__top">
+                  <div class="edu-card__tags">
+                    <span class="edu-card__level">Current College</span>
+                  </div>
+                  <span class="edu-status edu-status--active">ACTIVE ENROLLMENT</span>
+                </div>
+
+                <h3 class="edu-card__title">
+                  Bachelor of Science in Information Technology
+                </h3>
+                <p class="edu-card__school">Davao del Sur State College (DSSC)</p>
+
+                <ul class="edu-card__meta">
+                  <li>
+                    <span class="edu-meta__label">Department:</span>
+                    <span>College of Information and Digital Sciences</span>
+                  </li>
+                  <li>
+                    <span class="edu-meta__label">Location:</span>
+                    <span>Matti, Digos City</span>
+                  </li>
+                </ul>
+
+                <p class="edu-card__desc">
+                  Currently pursuing a Bachelor of Science in Information Technology at Davao del
+                  Sur State College, developing knowledge and practical skills in programming,
+                  web development, database management, and information systems. This academic
+                  journey continues to strengthen my technical abilities and prepare me for
+                  future opportunities in the technology field.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Senior High School -->
+          <article class="edu-item reveal">
+            <div class="edu-item__marker" aria-hidden="true">
+              <span class="edu-item__dot"></span>
+            </div>
+
+            <div class="edu-card card-glass">
+              <div class="edu-card__logo-wrap">
+                <img
+                  src="assets/images/igpit-shs-logo.png"
+                  alt="Igpit Senior High School official logo"
+                  class="edu-card__logo"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="edu-card__body">
+                <div class="edu-card__top">
+                  <div class="edu-card__tags">
+                    <span class="edu-card__level">Senior High School</span>
+                  </div>
+                  <span class="edu-status">COMPLETED</span>
+                </div>
+
+                <h3 class="edu-card__title">Igpit Senior High School</h3>
+
+                <ul class="edu-card__meta">
+                  <li>
+                    <span class="edu-meta__label">Educational Level:</span>
+                    <span>Senior High School</span>
+                  </li>
+                  <li>
+                    <span class="edu-meta__label">Strand:</span>
+                    <span>Information and Communications Technology (ICT)</span>
+                  </li>
+                </ul>
+
+                <p class="edu-card__desc">
+                  Completed Senior High School under the Information and Communications Technology
+                  strand, gaining foundational knowledge in computer technology and developing an
+                  interest in digital systems and technology.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Junior High School -->
+          <article class="edu-item reveal">
+            <div class="edu-item__marker" aria-hidden="true">
+              <span class="edu-item__dot"></span>
+            </div>
+
+            <div class="edu-card card-glass">
+              <div class="edu-card__logo-wrap">
+                <img
+                  src="assets/images/aplaya-extension-logo.png"
+                  alt="Aplaya Extension High School official logo"
+                  class="edu-card__logo"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="edu-card__body">
+                <div class="edu-card__top">
+                  <div class="edu-card__tags">
+                    <span class="edu-card__level">Junior High School</span>
+                  </div>
+                  <span class="edu-status">COMPLETED</span>
+                </div>
+
+                <h3 class="edu-card__title">Aplaya Extension High School</h3>
+
+                <ul class="edu-card__meta">
+                  <li>
+                    <span class="edu-meta__label">Educational Level:</span>
+                    <span>Junior High School</span>
+                  </li>
+                </ul>
+
+                <p class="edu-card__desc">
+                  Completed Junior High School at Aplaya Extension High School, building a strong
+                  academic foundation and developing essential knowledge, discipline, and
+                  learning skills.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Elementary Education -->
+          <article class="edu-item reveal">
+            <div class="edu-item__marker" aria-hidden="true">
+              <span class="edu-item__dot"></span>
+            </div>
+
+            <div class="edu-card card-glass">
+              <div class="edu-card__logo-wrap">
+                <img
+                  src="assets/images/aplaya-elementary-logo.png"
+                  alt="Aplaya Elementary School official logo"
+                  class="edu-card__logo"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="edu-card__body">
+                <div class="edu-card__top">
+                  <div class="edu-card__tags">
+                    <span class="edu-card__level">Elementary Education</span>
+                  </div>
+                  <span class="edu-status">COMPLETED</span>
+                </div>
+
+                <h3 class="edu-card__title">Aplaya Elementary School</h3>
+
+                <ul class="edu-card__meta">
+                  <li>
+                    <span class="edu-meta__label">Educational Level:</span>
+                    <span>Elementary Education</span>
+                  </li>
+                </ul>
+
+                <p class="edu-card__desc">
+                  Completed elementary education at Aplaya Elementary School, establishing the
+                  foundation of my academic journey through early learning, personal development,
+                  and essential educational experiences.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         CONTACT SECTION
+         ================================================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Have a question, project idea, or opportunity? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Social & Direct Info Column -->
+          <aside class="contact__info card-glass reveal">
+            <h3 class="contact__info-title">Connect With Me</h3>
+            <p class="contact__info-text">
+              I'm always open to learning opportunities, student collaborations, and meaningful
+              conversations about technology, software development, and design.
+            </p>
+
+            <ul class="social-list" id="contactSocialList">
+              <li>
+                <a href="#contact" class="social-link" data-social="facebook">
+                  <span class="social-link__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M14 8h2.5V4.5H14c-2.49 0-4 1.57-4 4.1V11H7.5v3.5H10V20h3.5v-5.5h2.7l.5-3.5h-3.2V8.9c0-.55.3-.9.5-.9z"
+                        stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="social-link__body">
+                    <span class="social-link__label">Facebook</span>
+                    <span class="social-link__value"></span>
+                  </span>
+                  <span class="social-link__arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+
+              <li>
+                <a href="#contact" class="social-link" data-social="instagram">
+                  <span class="social-link__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.6" />
+                      <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6" />
+                      <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
+                    </svg>
+                  </span>
+                  <span class="social-link__body">
+                    <span class="social-link__label">Instagram</span>
+                    <span class="social-link__value"></span>
+                  </span>
+                  <span class="social-link__arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+
+              <li>
+                <a href="#contact" class="social-link" data-social="tiktok">
+                  <span class="social-link__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M14.5 4v10.2a3.8 3.8 0 1 1-2.8-3.66V13.8a1.6 1.6 0 1 0 1.3 1.57V4h1.5c.35 1.95 1.85 3.45 3.8 3.8v2.2a6.4 6.4 0 0 1-3.8-1.35"
+                        stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="social-link__body">
+                    <span class="social-link__label">TikTok</span>
+                    <span class="social-link__value"></span>
+                  </span>
+                  <span class="social-link__arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+
+              <li>
+                <a href="#contact" class="social-link" data-social="email">
+                  <span class="social-link__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.6" />
+                      <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="social-link__body">
+                    <span class="social-link__label">Email</span>
+                    <span class="social-link__value"></span>
+                  </span>
+                  <span class="social-link__arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Contact Form Column -->
+          <form class="contact-form card-glass reveal reveal--delay" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" id="fullName" name="fullName" class="form-input" placeholder="Enter your full name"
+                  autocomplete="name" required aria-describedby="fullNameError" />
+                <span class="form-error" id="fullNameError" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="emailAddress" class="form-label">Email Address</label>
+                <input type="email" id="emailAddress" name="emailAddress" class="form-input"
+                  placeholder="Enter your email address" autocomplete="email" required
+                  aria-describedby="emailAddressError" />
+                <span class="form-error" id="emailAddressError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input"
+                placeholder="Internship, collaboration, or project inquiry" required aria-describedby="subjectError" />
+              <span class="form-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" rows="5"
+                placeholder="Write your message here..." required aria-describedby="messageError"></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary" id="submitBtn">
+                <span>Send Message</span>
+                <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M17.5 2.5L9.167 10.833M17.5 2.5l-5.833 15-3.334-6.667L1.667 7.5 17.5 2.5z"
+                    stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       FOOTER SECTION
+       ================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#home" class="brand">
+            <span class="brand__mark" aria-hidden="true">JP</span>
+            <span class="brand__text">JOHN PAULO HILAGA</span>
+          </a>
+          <p class="footer__tagline">
+            "Building ideas through code, creativity, and continuous learning."
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer Quick Navigation">
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social">
+          <h3 class="footer__heading">Social Links</h3>
+          <ul class="footer__links" id="footerSocialList">
+            <li><a href="#contact" data-social="facebook">Facebook</a></li>
+            <li><a href="#contact" data-social="instagram">Instagram</a></li>
+            <li><a href="#contact" data-social="tiktok">TikTok</a></li>
+            <li><a href="#contact" data-social="email">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; <span id="currentYear">2026</span> John Paulo Hilaga. All Rights Reserved.
+        </p>
+        <button type="button" class="btn btn--secondary btn--sm" id="footerBackToTop">
+          <span>Back to Top</span>
+          <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 15.833V4.167m0 0L5 9.167m5-5 5 5" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll-to-Top Button -->
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 15.833V4.167m0 0L5 9.167m5-5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card card-glass">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img src="" alt="" id="modalImage" class="modal-media__img" />
+      </div>
+
+      <div class="modal-body">
+        <span class="project-badge" id="modalBadge"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDescription"></p>
+        <div class="project-tags" id="modalTags"></div>
+        <p class="modal-note" id="modalNote"></p>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
