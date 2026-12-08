@@ -21,7 +21,7 @@ const PROJECTS_DATA = [
     description:
       "Hilaga Medical Care is a comprehensive healthcare and patient clinical information system designed to support digital healthcare operations and organized patient information management.",
     technologies: ["HTML", "CSS", "JavaScript", "MySQL", "UI/UX Design"],
-    image: "assets/images/hilaga-medical-care.png",
+    image: "hilaga-medical-care.png",
     imageAlt: "Hilaga Medical Care registration interface screenshot",
     featured: true,
     projectUrl: null
